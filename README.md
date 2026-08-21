@@ -1,9 +1,9 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Hey,%20I'm%20Lander%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Junior%20Developer%20·%20Belgium&descAlignY=55&descSize=18" width="100%"/>
 <a href="https://github.com/cuyperslander05">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Junior+Developer;.NET+%2F+C%23+%7C+Python+%7C+TypeScript;Building+Minecraft+mods+%2B+indie+apps;Always+shipping+something.&font=Fira+Code&center=true&width=650&height=45&color=764ba2&vCenter=true&size=22" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Junior+Developer;.NET+%2F+C%23+%7C+Python+%7C+TypeScript;Always+shipping+something.&font=Fira+Code&center=true&width=650&height=45&color=764ba2&vCenter=true&size=22" alt="Typing SVG"/>
 </a>
-
+<br/><br/>
 <img src="https://komarev.com/ghpvc/?username=cuyperslander05&label=Profile%20Views&color=764ba2&style=flat-square&base=100" alt="Profile Views"/>
 &nbsp;
 <img src="https://img.shields.io/github/followers/cuyperslander05?label=Followers&style=flat-square&color=667eea&labelColor=1a1b26" alt="Followers"/>
@@ -17,7 +17,7 @@
 name: Lander
 role: Junior Developer
 location: Leuven, Belgium 🇧🇪
-education: Graduaat Programmeren   UCLL (2026)
+education: Graduaat Programmeren — UCLL (2026)
 
 background:
   - .NET / C#
