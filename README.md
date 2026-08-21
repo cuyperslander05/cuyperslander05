@@ -1,8 +1,8 @@
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Hey,%20I'm%20Lander%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Junior%20Developer%20@%20imec%20·%20Belgium&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Hey,%20I'm%20Lander%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Junior%20Developer%20·%20Belgium&descAlignY=55&descSize=18" width="100%"/>
 <a href="https://github.com/USERNAME">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Junior+Developer+%40+imec;.NET+%2F+C%23+%7C+Python+%7C+TypeScript;Building+internal+tools+by+day...;...and+Minecraft+mods+%2B+indie+apps+by+night;Always+shipping+something.&font=Fira+Code&center=true&width=650&height=45&color=764ba2&vCenter=true&size=22" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com/?lines=Junior+Developer;.NET+%2F+C%23+%7C+Python+%7C+TypeScript;Building+Minecraft+mods+%2B+indie+apps;Always+shipping+something.&font=Fira+Code&center=true&width=650&height=45&color=764ba2&vCenter=true&size=22" alt="Typing SVG"/>
 </a>
 <br/><br/>
  
@@ -17,7 +17,7 @@
  
 ```yaml
 name: Lander
-role: Junior Developer @ imec
+role: Junior Developer
 location: Leuven, Belgium 🇧🇪
 education: Graduaat Programmeren — UCLL (2026)
  
@@ -29,7 +29,6 @@ background:
   - Java
  
 currently:
-  - 🔧 Maintaining an internal desktop app for lab environments (.NET 8, Blazor Hybrid)
   - 🐍 Contributing to a Django-based membership platform for youth organisations
   - ⛏️  Building Fabric mods & Baritone add-ons for Minecraft
   - 📱 Shipping small indie apps (previously live on the Play Store & App Store)
