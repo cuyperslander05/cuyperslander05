@@ -1,16 +1,15 @@
-
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Hey,%20I'm%20Lander%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Junior%20Developer%20·%20Belgium&descAlignY=55&descSize=18" width="100%"/>
-<a href="https://github.com/USERNAME">
+<a href="https://github.com/cuyperslander05">
   <img src="https://readme-typing-svg.demolab.com/?lines=Junior+Developer;.NET+%2F+C%23+%7C+Python+%7C+TypeScript;Building+Minecraft+mods+%2B+indie+apps;Always+shipping+something.&font=Fira+Code&center=true&width=650&height=45&color=764ba2&vCenter=true&size=22" alt="Typing SVG"/>
 </a>
 <br/><br/>
  
-<img src="https://komarev.com/ghpvc/?username=USERNAME&label=Profile%20Views&color=764ba2&style=flat-square&base=100" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=cuyperslander05&label=Profile%20Views&color=764ba2&style=flat-square&base=100" alt="Profile Views"/>
 &nbsp;
-<img src="https://img.shields.io/github/followers/USERNAME?label=Followers&style=flat-square&color=667eea&labelColor=1a1b26" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/cuyperslander05?label=Followers&style=flat-square&color=667eea&labelColor=1a1b26" alt="Followers"/>
 &nbsp;
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FUSERNAME&query=%24.public_repos&suffix=%2B&label=Repos&style=flat-square&color=f093fb&labelColor=1a1b26" alt="Repos"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fcuyperslander05&query=%24.public_repos&suffix=%2B&label=Repos&style=flat-square&color=f093fb&labelColor=1a1b26" alt="Repos"/>
 </div>
 <br/>
 ## 🧑‍💻 About Me
@@ -66,20 +65,20 @@ hobbies:
 ## 📊 GitHub Stats
  
 <div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&count_private=true"/>
-<img height="180em" src="https://streak-stats.demolab.com/?user=USERNAME&theme=tokyonight&hide_border=true&background=0d1117&ring=667eea&fire=764ba2&currStreakLabel=764ba2"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=cuyperslander05&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&icon_color=764ba2&text_color=c9d1d9&count_private=true"/>
+<img height="180em" src="https://streak-stats.demolab.com/?user=cuyperslander05&theme=tokyonight&hide_border=true&background=0d1117&ring=667eea&fire=764ba2&currStreakLabel=764ba2"/>
 <br/><br/>
  
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&text_color=c9d1d9"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=cuyperslander05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=667eea&text_color=c9d1d9"/>
 <br/><br/>
  
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&bg_color=0d1117&color=667eea&line=764ba2&point=c9d1d9&area=true&area_color=667eea&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=cuyperslander05&bg_color=0d1117&color=667eea&line=764ba2&point=c9d1d9&area=true&area_color=667eea&hide_border=true&custom_title=Contribution%20Activity" width="95%"/>
 </div>
 <br/>
 ## 🏆 Trophies
  
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10"/>
+<img src="https://github-profile-trophy.vercel.app/?username=cuyperslander05&theme=discord&no-frame=true&no-bg=true&column=7&margin-w=10"/>
 </div>
 <br/>
 ## 💭 Random Dev Quote
@@ -91,7 +90,7 @@ hobbies:
 ## 🌐 Connect
  
 <div align="center">
-<a href="https://github.com/USERNAME"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26"/></a>
+<a href="https://github.com/cuyperslander05"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1b26"/></a>
 &nbsp;
 <a href="https://linkedin.com/in/LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1b26"/></a>
 &nbsp;
@@ -102,4 +101,3 @@ hobbies:
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=100&section=footer"/>
 </div>
- 
