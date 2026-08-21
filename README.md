@@ -30,13 +30,12 @@ background:
  
 currently:
   - 🐍 Contributing to a Django-based membership platform for youth organisations
-  - ⛏️  Building Fabric mods & Baritone add-ons for Minecraft
   - 📱 Shipping small indie apps (previously live on the Play Store & App Store)
  
 hobbies:
   - 🏐 Beach volleyball
   - 🏃 Running & fitness
-  - 🎮 Gaming (Dead by Daylight, Fortnite)
+  - 🎮 Gaming
   - 🎧 Music production
 ```
  
@@ -58,16 +57,10 @@ hobbies:
 <div align="center">
 <img src="https://img.shields.io/badge/⛏️_AstralClient-Fabric_launcher-667eea?style=for-the-badge&labelColor=1a1b26"/>
 &nbsp;
-<img src="https://img.shields.io/badge/🧱_SMPUtils-Paper_plugin-764ba2?style=for-the-badge&labelColor=1a1b26"/>
-&nbsp;
-<img src="https://img.shields.io/badge/🚜_Excavator_Mod-Baritone_addon-f093fb?style=for-the-badge&labelColor=1a1b26"/>
-&nbsp;
 <img src="https://img.shields.io/badge/🗡️_Dungeon_Crawler-Phaser_game-667eea?style=for-the-badge&labelColor=1a1b26"/>
 </div>
 <br/>
 - **AstralClient** — a custom Fabric-based Minecraft client launcher, built with Electron + TypeScript and Microsoft OAuth login
-- **SMPUtils** — a Paper plugin adding mini blocks, mob head drops, and hopper filters to a Minecraft server
-- **Excavator Mod** — a Fabric/Baritone add-on that clears a full 3D region — including liquids — automatically
 - **Dungeon Crawler** — a Soul Knight–inspired twin-stick shooter built with Phaser
 <br/>
 ## 📊 GitHub Stats
