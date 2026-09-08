@@ -57,6 +57,7 @@ hobbies:
 <img src="https://img.shields.io/badge/⛏️_AstralClient-Fabric_launcher-667eea?style=for-the-badge&labelColor=1a1b26"/>
 &nbsp;
 <img src="https://img.shields.io/badge/🗡️_Dungeon_Crawler-Phaser_game-667eea?style=for-the-badge&labelColor=1a1b26"/>
+<img src="https://img.shields.io/badge/💪_Moveo_calesthenics_camera_app-667eea?style=for-the-badge&labelColor=1a1b26"/>
 </div>
 
 - **AstralClient** — a custom Fabric-based Minecraft client launcher, built with Electron + TypeScript and Microsoft OAuth login
